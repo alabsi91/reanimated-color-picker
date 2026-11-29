@@ -14,23 +14,71 @@
 
 - **Supports right-to-left (RTL) layouts.**
 
-![Example_1](https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_1.png)
-![Example_7](https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_7.png)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_1-dark.png">
+    <img src="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_1.png" width="240" alt="Saturation and brightness panel with hue and opacity sliders">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_7-dark.png">
+    <img src="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_7.png" width="244" alt="Circular hue slider around a saturation and brightness panel">
+  </picture>
+</p>
 
-![Example_2](https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_2.png)
-![Example_3](https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_3.png)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_2-dark.png">
+    <img src="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_2.png" width="240" alt="Hue and saturation panel with brightness and opacity sliders">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_3-dark.png">
+    <img src="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_3.png" width="240" alt="Hue and brightness panel with saturation and opacity sliders">
+  </picture>
+</p>
 
-![Example_4](https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_4.png)
-![Example_5](https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_5.png)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_4-dark.png">
+    <img src="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_4.png" width="240" alt="Saturation color wheel with extra selection handles">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_5-dark.png">
+    <img src="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_5.png" width="240" alt="Brightness color wheel with saturation and opacity sliders">
+  </picture>
+</p>
 
-![Example_8](https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_8.png)
-![Example_9](https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_9.png)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_8-dark.png">
+    <img src="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_8.png" width="240" alt="Horizontal hue, saturation, brightness, and opacity sliders">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_9-dark.png">
+    <img src="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_9.png" width="217" alt="Vertical hue, saturation, brightness, and opacity sliders">
+  </picture>
+</p>
 
-![Example_10](https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_10.png)
-![Example_11](https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_11.png)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_10-dark.png">
+    <img src="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_10.png" width="252" alt="Horizontal red, green, blue, and opacity sliders">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_11-dark.png">
+    <img src="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_11.png" width="228" alt="Vertical red, green, blue, and opacity sliders">
+  </picture>
+</p>
 
-![Example_6](https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_6.png)
-![Example_12](https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_12.png)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_6-dark.png">
+    <img src="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_6.png" width="240" alt="Spectrum panel with an opacity slider">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_12-dark.png">
+    <img src="https://raw.githubusercontent.com/alabsi91/reanimated-color-picker/main/images/example_12.png" width="230" alt="Color grid with an opacity slider">
+  </picture>
+</p>
 
 ## Examples
 
