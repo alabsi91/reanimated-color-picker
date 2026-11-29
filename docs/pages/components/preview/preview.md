@@ -4,7 +4,14 @@ sidebar.parent.order: 4
 
 # `<Preview />`
 
-![preview](@assets/images/preview.png)
+<p>
+  <img
+    src="@assets/images/preview.png"
+    alt="Initial and selected colors shown side by side with their hex values"
+    width="300"
+    height="50"
+  />
+</p>
 
 A preview of the selected and initial color.
 
